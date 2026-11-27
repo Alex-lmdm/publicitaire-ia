@@ -52,6 +52,10 @@ final), et une phrase
 courte juste au-dessus à la fin (« Touche le lien. »). Dis au client où le poser. Ne dessine
 jamais sa place (un cadre en pointillés, un rectangle vide) : sans le sticker, le spectateur voit
 une flèche qui montre un vide.
+La bande coupe l'écran en deux (27/11/2026, story Black Friday) : le film tient au-dessus (269 →
+1180), et le bas, sous la bande (1420 → 1700), restait vide sur toute la planche. Poses-y un objet
+de la scène qui reste jusqu'à la fin et conclut ce qu'on a vu (le tas où tombent les promos
+refusées), jamais du texte à lire.
 
 ## Ce qui change selon le support
 
